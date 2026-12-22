@@ -1,12 +1,12 @@
 name: Build LineageOS Mi439
 
 on:
-  workflow_dispatch: # Permite você iniciar a compilação clicando em um botão no GitHub
+  workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-22.04
-    timeout-minutes: 360 # Limite máximo gratuito (6 horas)
+    timeout-minutes: 360
 
     steps:
       - name: 1. Limpar espaço em disco e criar Swap
